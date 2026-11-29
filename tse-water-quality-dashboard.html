@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TSE Quality Monitoring Dashboard | Mohamed Youssuf</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #243247;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(120deg, #102c54, #1765a3);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 5px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #14558a;
+}
+
+h3 {
+    color: #208589;
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 15px;
+}
+
+.kpi {
+    background: #edf5fc;
+    border-left: 4px solid #1765a3;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.kpi strong {
+    display: block;
+    font-size: 30px;
+    color: #14558a;
+}
+
+.green strong {
+    color: #009e49;
+}
+
+.red strong {
+    color: #dc3545;
+}
+
+.note {
+    background: #edf5fc;
+    padding: 15px;
+    border-left: 4px solid #1765a3;
+    border-radius: 5px;
+}
+
+.button {
+    display: inline-block;
+    background: #1765a3;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>TSE Water Quality Monitoring &amp; Compliance</h1>
+
+    <p>Treated Sewage Effluent – 2026</p>
+
+    <p>Power BI | Water Quality Analytics Case Study</p>
+
+    <p>Mohamed Youssuf</p>
+
+</header>
+
+<div class="container">
+
+<section>
+
+    <h2>Project Overview</h2>
+
+    <p>
+        An interactive three-page Power BI dashboard
+        developed to monitor the quality and compliance
+        of Treated Sewage Effluent (TSE) across wastewater
+        treatment plants.
+    </p>
+
+    <p>
+        The project combines water chemistry, laboratory
+        data analysis, wastewater treatment knowledge,
+        and business intelligence to support operational
+        monitoring and data-driven decision-making.
+    </p>
+
+    <p>
+        The dashboard transforms laboratory test results
+        into actionable insights, enabling users to identify
+        non-compliant samples, monitor critical parameters,
+        and evaluate treatment performance over time.
+    </p>
+
+</section>
+
+<section>
+
+    <h2>Key Performance Indicators</h2>
+
+    <div class="kpis">
+
+        <div class="kpi">
+            <strong>4,956</strong>
+            Total Samples
+        </div>
+
+        <div class="kpi green">
+            <strong>96.11%</strong>
+            Sample Compliance
+        </div>
+
+        <div class="kpi red">
+            <strong>193</strong>
+            Failed Samples
+        </div>
+
+        <div class="kpi red">
+            <strong>223</strong>
+            Failed Tests
+        </div>
+
+        <div class="kpi">
+            <strong>41,200</strong>
+            Total Tests
+        </div>
+
+        <div class="kpi">
+            <strong>3,115</strong>
+            Heavy Metal Tests
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Page 1 – Compliance Overview</h2>
+
+    <img src="tse-overview.png"
+         alt="TSE Compliance Overview Dashboard"
+         loading="lazy">
+
+    <p>
+        Provides a comprehensive overview of laboratory
+        performance and treated water quality compliance.
+    </p>
+
+    <ul>
+
+        <li>Overall sample compliance monitoring.</li>
+
+        <li>Total and failed sample analysis.</li>
+
+        <li>Physical, chemical, and microbiological
+            parameter analysis.</li>
+
+        <li>Identification of frequently failed parameters.</li>
+
+        <li>Treatment plant compliance ranking.</li>
+
+        <li>Detailed non-compliant laboratory results.</li>
+
+        <li>Passed versus failed test distribution.</li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Page 2 – Heavy Metals Analysis</h2>
+
+    <img src="tse-heavy-metals.png"
+         alt="TSE Heavy Metals Analysis Dashboard"
+         loading="lazy">
+
+    <p>
+        A dedicated analytical page for monitoring heavy
+        metal concentrations and identifying non-compliant
+        results across treatment plants.
+    </p>
+
+    <ul>
+
+        <li>Heavy metal compliance monitoring.</li>
+
+        <li>Ranking of non-compliant heavy metal parameters.</li>
+
+        <li>Monthly compliance and failure trends.</li>
+
+        <li>Failed sample distribution by treatment plant.</li>
+
+        <li>Detailed heavy metal laboratory results.</li>
+
+        <li>Analysis of 3,115 heavy metal tests,
+            including 62 failed tests.</li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Page 3 – Monthly Compliance Trends</h2>
+
+    <img src="tse-monthly-trends.png"
+         alt="TSE Monthly Compliance Trends Dashboard"
+         loading="lazy">
+
+    <p>
+        A time-series analysis page designed to monitor
+        monthly compliance performance and identify
+        periods requiring further operational investigation.
+    </p>
+
+    <ul>
+
+        <li>Monthly sample compliance trends.</li>
+
+        <li>Monthly failed sample monitoring.</li>
+
+        <li>Identification of critical performance periods.</li>
+
+        <li>Comparison of frequently failed parameters.</li>
+
+        <li>Historical performance evaluation.</li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Data Analysis &amp; Methodology</h2>
+
+    <ul>
+
+        <li>Laboratory data cleaning and transformation
+            using Power Query.</li>
+
+        <li>Data restructuring using Unpivot operations.</li>
+
+        <li>DAX measures for dynamic KPI calculations.</li>
+
+        <li>Compliance classification based on applicable
+            parameter limits.</li>
+
+        <li>Date-based logic to accommodate changes
+            in compliance limits during the year.</li>
+
+        <li>Separate calculations for sample-level
+            and test-level compliance.</li>
+
+        <li>Interactive filtering by treatment plant,
+            branch, city, and month.</li>
+
+        <li>Conditional formatting and dynamic
+            performance visualization.</li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Key Analytical Insights</h2>
+
+    <ul>
+
+        <li>
+            Overall sample compliance reached 96.11%
+            in the displayed reporting period.
+        </li>
+
+        <li>
+            Boron was the most frequently failed
+            parameter in the heavy metals analysis,
+            with 47 failed tests.
+        </li>
+
+        <li>
+            July recorded the highest displayed monthly
+            sample compliance rate at 98.98%.
+        </li>
+
+        <li>
+            November recorded a displayed compliance
+            rate of 90.10%, indicating an area for
+            further investigation.
+        </li>
+
+        <li>
+            Parameter-level and plant-level analysis
+            can support the identification of recurring
+            water quality issues.
+        </li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Operational &amp; Business Value</h2>
+
+    <p>
+        The dashboard demonstrates how laboratory data
+        can be transformed into meaningful operational
+        intelligence for wastewater treatment management.
+    </p>
+
+    <ul>
+
+        <li>Support water quality compliance monitoring.</li>
+
+        <li>Identify recurring non-compliant parameters.</li>
+
+        <li>Prioritize operational investigations.</li>
+
+        <li>Support environmental performance monitoring.</li>
+
+        <li>Reduce manual reporting effort.</li>
+
+        <li>Improve visibility of treatment performance.</li>
+
+        <li>Support data-driven management decisions.</li>
+
+    </ul>
+
+</section>
+
+<section>
+
+    <h2>Tools &amp; Techniques</h2>
+
+    <p>
+        Power BI | Excel | Power Query | DAX |
+        Data Modeling | Data Cleaning | Unpivot |
+        Conditional Formatting | KPI Development |
+        Time-Series Analysis | Water Quality Analytics |
+        Environmental Compliance Monitoring
+    </p>
+
+</section>
+
+<section>
+
+    <h2>Data Confidentiality</h2>
+
+    <div class="note">
+
+        Treatment plant identifiers have been obscured
+        in the dashboard screenshots.
+
+        This portfolio presentation focuses on analytical
+        methodology, dashboard development, and water
+        quality monitoring capabilities.
+
+        The underlying laboratory dataset is not included
+        in this portfolio presentation.
+
+    </div>
+
+</section>
+
+<a class="button" href="index.html">
+    Back to Portfolio
+</a>
+
+</div>
+
+<footer>
+    © 2026 Mohamed Youssuf | Data Analytics Portfolio
+</footer>
+
+</body>
+</html>
