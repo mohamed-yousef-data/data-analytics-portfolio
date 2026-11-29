@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NRW Performance Dashboard | Mohamed Youssuf</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f7fb;
+    color: #243247;
+    line-height: 1.7;
+}
+
+header {
+    background: linear-gradient(120deg, #102c54, #1765a3);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    margin: 0 0 10px;
+    font-size: 36px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 5px;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+h2 {
+    color: #14558a;
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 15px;
+}
+
+.kpi {
+    background: #edf5fc;
+    border-left: 4px solid #1765a3;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.kpi strong {
+    display: block;
+    font-size: 28px;
+    color: #14558a;
+}
+
+.note {
+    background: #fff8e6;
+    padding: 15px;
+    border-left: 4px solid #e5ac32;
+    border-radius: 5px;
+}
+
+.button {
+    display: inline-block;
+    background: #1765a3;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #64748b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Non-Revenue Water (NRW) Performance</h1>
+    <p>Eastern Province – Saudi Arabia</p>
+    <p>Power BI Data Analytics Case Study</p>
+    <p>Mohamed Youssuf</p>
+</header>
+
+<div class="container">
+
+<section>
+    <h2>Project Overview</h2>
+    <p>
+        An interactive Power BI dashboard designed to monitor
+        and analyze Non-Revenue Water (NRW) performance across
+        six selected areas in the Eastern Province of Saudi Arabia.
+    </p>
+    <p>
+        The project demonstrates how data analytics can support
+        water loss reduction, operational efficiency, geographical
+        performance monitoring, and data-driven decision-making
+        in water distribution networks.
+    </p>
+</section>
+
+<section>
+    <h2>Dashboard Preview</h2>
+    <img src="nrw-dashboard.png"
+         alt="Non-Revenue Water Performance Dashboard">
+</section>
+
+<section>
+    <h2>Key Performance Indicators – 2025</h2>
+
+    <div class="kpis">
+
+        <div class="kpi">
+            <strong>23.4%</strong>
+            NRW Rate
+        </div>
+
+        <div class="kpi">
+            <strong>106M m³</strong>
+            NRW Volume
+        </div>
+
+        <div class="kpi">
+            <strong>451M m³</strong>
+            System Input Volume
+        </div>
+
+        <div class="kpi">
+            <strong>346M m³</strong>
+            Billed Consumption
+        </div>
+
+        <div class="kpi">
+            <strong>58.44K km</strong>
+            Network Length
+        </div>
+
+        <div class="kpi">
+            <strong>86.52%</strong>
+            Repair Rate
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Dashboard Features</h2>
+    <ul>
+        <li>Monthly NRW performance and trend analysis.</li>
+        <li>Geographical visualization of water loss rates.</li>
+        <li>Monthly water balance analysis.</li>
+        <li>Real and apparent water loss breakdown.</li>
+        <li>Year-over-year performance comparison.</li>
+        <li>Regional performance ranking.</li>
+        <li>Interactive year, month, and area filters.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Key Analytical Insights</h2>
+    <ul>
+        <li>
+            Dammam recorded the highest NRW rate
+            among the selected areas at 26.4%.
+        </li>
+        <li>
+            Qatif recorded the lowest NRW rate at 19.9%.
+        </li>
+        <li>
+            Monthly NRW declined from 25.4% in January
+            to 21.4% in December.
+        </li>
+        <li>
+            The reported annual average decreased from
+            28.71% in 2024 to 23.13% in 2025,
+            a reduction of 5.58 percentage points.
+        </li>
+        <li>
+            Real losses represent the largest component
+            of the displayed water loss breakdown.
+        </li>
+    </ul>
+</section>
+
+<section>
+    <h2>Business Value</h2>
+    <p>
+        This dashboard demonstrates how water utilities can
+        use business intelligence to identify high-loss areas,
+        prioritize leakage investigations, monitor operational
+        performance, and support water conservation strategies.
+    </p>
+</section>
+
+<section>
+    <h2>Tools &amp; Techniques</h2>
+    <p>
+        Power BI | Excel | Power Query | DAX |
+        Data Modeling | Shape Map | KPI Development |
+        Geospatial Analysis | Data Visualization
+    </p>
+</section>
+
+<section>
+    <h2>Data Disclaimer</h2>
+    <div class="note">
+        This project uses simulated data for educational
+        and portfolio purposes. It does not represent actual
+        water utility performance or official statistics.
+        Geographical boundaries are approximate.
+    </div>
+</section>
+
+<a class="button" href="index.html">
+    Back to Portfolio
+</a>
+
+</div>
+
+<footer>
+    © 2026 Mohamed Youssuf | Data Analytics Portfolio
+</footer>
+
+</body>
+</html>
